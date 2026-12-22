@@ -28,7 +28,24 @@ O'zbekistonda IELTS'ga tayyorlanayotganlar mashq matnlarini topa oladi, lekin ko
 - Audio va rasmlarni brauzerdan to'g'ridan-to'g'ri yuklash
 - Tarif so'rovlari va server xatolari Telegram bot orqali keladi
 
-## Ko'rinishlar
+## Ilova ichida
+
+![Boshqaruv paneli](screens/panel.png)
+
+| | |
+|---|---|
+| ![Barcha testlar](screens/testlar.png) | ![Natijalar](screens/natijalar.png) |
+| Barcha testlar va davom ettirish | Natijalar va band o'sishi |
+| ![Listening](screens/listening.png) | ![Reading](screens/reading.png) |
+| Listening: audio, taymer, savollar paneli | Reading: matn va savollar yonma-yon |
+| ![Writing](screens/writing.png) | ![To'liq mock](screens/full-mock.png) |
+| Writing: so'z sanagich, avtomatik saqlash | To'liq mock: Listening, Reading, Writing ketma-ket |
+| ![Ask AI](screens/ask-ai.png) | ![Lug'at](screens/lugat-tanlash.png) |
+| Ask AI: IELTS bo'yicha yordamchi | Lug'at: ma'noni tanlash, o'zbekcha tarjima bilan |
+
+> Ichki skrinshotlar mening o'z test akkauntimdan olingan. Test matnlari, savollar va test nomlari mualliflik huquqi sababli xiralashtirilgan.
+
+## Sayt sahifalari
 
 | | |
 |---|---|
